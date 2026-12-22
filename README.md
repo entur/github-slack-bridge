@@ -60,7 +60,9 @@ With Docker (build the JAR first):
 
 ```bash
 docker build -t github-slack-bridge .
+echo -XX:+ExitOnOutOfMemoryError > jvm.args  # the image reads the JVM flags from this file
 docker run -p 8080:8080 \
+  -v "$PWD/jvm.args:/etc/application-config/jvm.args:ro" \
   -e SLACK_WEBHOOK_URL=your_slack_webhook_url \
   -e GITHUB_WEBHOOK_SECRET=your_github_secret \
   github-slack-bridge
