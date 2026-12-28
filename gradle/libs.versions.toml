@@ -2,8 +2,8 @@
 coroutines = "1.11.0"
 kotlin = "2.5.0"
 kotlinxSerialization = "1.13.0"
-ktor = "3.6.2"
-logback = "1.6.8"
+ktor = "3.6.3"
+logback = "1.6.10"
 shadow = "9.6.1"
 
 [libraries]
